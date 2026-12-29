@@ -50,9 +50,9 @@
     <string name="incompatible_api_max_DESC_FORMAT">最高 API 版本為 %d。</string>
     <string name="incompatible_api_min_DESC_FORMAT">最低 API 版本為 %d。</string>
     <string name="incompatible_features_DESC">功能欠奉。</string>
-    <string name="incompatible_older_DESC">呢個版本舊過您部機安裝咗嘅版本。請先行解除安裝。</string>
+    <string name="incompatible_older_DESC">呢個版本舊過安裝喺您部機嘅版本。請先行解除安裝。</string>
     <string name="incompatible_platforms_DESC_FORMAT">您嘅 %1$s 平台恕不支援。支援嘅平台：%2$s。</string>
-    <string name="incompatible_signature_DESC">呢個版本簽署用嘅憑證，同您部機安裝咗嘅版本唔同。\n請先行解除安裝。</string>
+    <string name="incompatible_signature_DESC">呢個版本簽署用嘅憑證，同安裝喺您部機嘅版本唔同。\n請先行解除安裝。</string>
     <string name="incompatible_version">版本唔兼容</string>
     <string name="incompatible_versions">唔兼容嘅版本</string>
     <string name="incompatible_versions_summary">同部機唔兼容嘅版本都照騷出嚟。</string>
@@ -115,7 +115,7 @@
     <string name="recently_updated">最近出咗更新</string>
     <string name="repositories">存庫</string>
     <string name="repository">存庫</string>
-    <string name="repository_not_used_DESC">呢個存庫仲未用過。\n連接去睇過入面有咩 app。</string>
+    <string name="repository_not_used_DESC">未曾用過呢個存庫。\n連接去睇過入面有咩 app。</string>
     <string name="repository_unsigned_DESC">驗證唔到未有簽署嘅 app 清單。\n由未經簽署嘅存庫入面下載 app 請小心。</string>
     <string name="requires_FORMAT">事必要 %s</string>
     <string name="save">儲存</string>
@@ -357,7 +357,7 @@
     <string name="clients">用戶端</string>
     <string name="monthly">每月計</string>
     <string name="top_apps">上榜 app</string>
-    <string name="top_apps_notice">目前，僅有 IzzyOnDroid 提供下載統計，故此上榜 app 僅為該存庫限定。</string>
+    <string name="top_apps_notice">現時僅有 IzzyOnDroid 提供下載統計，故此上榜 app 僅為該存庫限定。</string>
     <string name="connection_error_FORMAT">伺服器回應無效，代碼：%s %s</string>
     <string name="no_validation_error">無驗證錯誤。</string>
     <string name="search_for_repository">搵存庫</string>
@@ -418,7 +418,7 @@
     <string name="list_animation_description">主頁面嘅清單要動畫</string>
     <string name="root_permission">安裝毋過問</string>
     <string name="root_permission_description">用 root 嚟安裝，不經人手操作</string>
-    <string name="root_session_installer_description">相對慢啲，但喺 Android 13+ 則可避免同安裝咗嘅 app 出問題。</string>
+    <string name="root_session_installer_description">相對稍慢，但喺 Android 13+ 上則可避免同安裝咗嘅 app 出問題。</string>
     <string name="dynamic">跟大路調和系</string>
     <string name="trackers_identification_description">呢挺追蹤器畀啲 app 用到特定服務嘅登入服務，例如 Facebook。</string>
     <string name="trackers_analytics_description">呢挺追蹤器用嚟收集統計資料，睇過您對啲 app 點用法，例如點擊、按壓。</string>
@@ -507,7 +507,7 @@
     <string name="show_disabled_apps_summary">安裝咗嘅 app 清單同埋更新，都照騷埋已停用嘅 app。</string>
     <string name="warning_not_default_app_handler">Neo Store 未設定成預設嘅 app，去開啟源自 apt.izzysoft.de 同 f-droid.org 嘅 app 拎。撳一下設定成預設。</string>
     <string name="download_manager_summary">用返系統嘅下載管理員嚟下載啲 app，更為可靠。惟呢個選項並不支援 TOR 或者自訂嘅代理伺服器，而係會用返系統嘅設定。</string>
-    <string name="download_show_dialog">問過先下載</string>
+    <string name="download_show_dialog">下載先過問</string>
     <string name="download_show_dialog_summary">問過您係咪肯定要下載個 app (然後至開始下載)。</string>
     <string name="initial_sync_repositories">您會唔會想同步超前部署嘅存庫 (官方 F-Droid、IzzyOnDroid 同埋 Guardian Project)？</string>
     <string name="max_parallel_downloads">用 Neo Store 嘅下載管理員時，平行下載嘅數目上限。</string>
