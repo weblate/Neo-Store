@@ -1,8 +1,8 @@
-Adicionado: Transferência e sincronização paralelas
-Adicionado: Exportação/importação de aplicativos e repositórios instalados
-Adicionado: +50 novos repositórios
-Adicionado: Modo para crianças
-Correção: Chamadas para endereços Tor
-Atualização: Reformular toda a interface do usuário
-Atualização: Melhora a configuração do valor da caixa de diálogo de preferências
-e muito mais, em mais de 440 commits e 380 contribuições de tradução
+Adicionar: Download e sincronização paralelos
+Adicionar: Exportar/importar aplicativos e repositórios instalados
+Adicionar: +50 novos repositórios
+Adicionar: Modo infantil
+Correção: Chamando endereços Tor
+Atualização: Reformulação completa da interface do usuário
+Atualização: Melhoria na configuração de valores da caixa de diálogo de preferências
++ muito mais em mais de 440 commits e 380 contribuições de tradução

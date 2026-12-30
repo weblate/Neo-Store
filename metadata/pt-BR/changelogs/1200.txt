@@ -1,8 +1,8 @@
-Adicionar: Preferência para o provedor de estatísticas de download ou desativá-lo
-Adicionar: Notificação de progresso ao processo de download de estatísticas
-Correção: Aplique as alterações do instalador diretamente
-Correção: Exibição apenas das opções de tema/instalador/bloqueio disponíveis
-Atualização: Reformulação de todos os processos de backend, repositórios e instaladores para um desempenho muito melhor
-Atualização: Melhoria na notificação de falhas de sincronização ou download
-Atualização: Classificação localizada das categorias na página Explorar
-e muito mais em mais de 60 commits e 19 contribuições de tradução
+Adicionar: Preferência para o provedor de estatísticas de download ou para desabilitá-lo
+Adicionar: Notificação de progresso para download-stats worker
+Corrigir: Aplicar alterações do instalador diretamente
+Corrigir: Mostrando apenas possíveis opções de tema / instalador / bloqueio
+Atualização: Revamp todos os trabalhadores de back-end, repositórios e instaladores para um desempenho muito melhor
+Atualização: Melhorar a falha de relatórios de sincronização ou downloads
+Atualização: tipo de categorias localizadas na página Explore
+mais muitos mais em mais de 60 commits & 19 contribuições de tradução

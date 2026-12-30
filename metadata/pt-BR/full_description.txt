@@ -1,11 +1,11 @@
 Um cliente F-Droid rápido e repleto de recursos:
 
-* Experiência do usuário (UX) focada em capacitar os usuários.
-* Sem cartões ou animações impróprias.
+* Experiência do usuário (UX) focada em capacitar os usuários
+* Sem cartões ou animações impróprias
 * Sincronização rápida de repositórios
-* Componentes padrão do Android e dependências mínimas.
+* Componentes padrão do Android e dependências mínimas
 
 Uma adaptação/modificação direta de Foxy-Droid
 
 Software livre copyleft, licenciado sob GPLv3+. \
-Usar, estudar, modificar e compartilhar; com todos..
+Usar, estudar, modificar e compartilhar; com todos.

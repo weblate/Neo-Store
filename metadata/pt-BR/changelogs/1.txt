@@ -1,2 +1,2 @@
-* Cor principal alterada para Google Green
-* Adicionado agradecimento ao usuário kitsunyan
+* Alterei a cor primária para Verde Google
+* Créditos adicionados a kitsunyan
