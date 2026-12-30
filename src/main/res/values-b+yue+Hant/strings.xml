@@ -171,7 +171,7 @@
     <string name="prefs_language_title">個 app 用咩文</string>
     <string name="prefs_personalization">品味</string>
     <string name="show_less">收起佢</string>
-    <string name="latest">新一期</string>
+    <string name="latest">全新一期</string>
     <string name="explore">貨比貨</string>
     <string name="update_all">全部安裝</string>
     <string name="installed_applications">安裝咗</string>
@@ -353,7 +353,7 @@
     <string name="sensitive_permission_detected_list">偵測到新嘅敏感權限：</string>
     <string name="sensitive_permission_error_DESC">敏感權限錯誤</string>
     <string name="disable_permissions_check">停用權限查驗</string>
-    <string name="disable_permissions_check_summary">唔使查驗下載咗嘅 APK 係咪同安裝咗嘅 app 有相同還是新嘅權限。</string>
+    <string name="disable_permissions_check_summary">唔使查驗下載咗嘅 APK 係咪同安裝咗嘅 app 一樣或者新出權限。</string>
     <string name="clients">用戶端</string>
     <string name="monthly">每月計</string>
     <string name="top_apps">上榜 app</string>
@@ -537,7 +537,7 @@
     <string name="bottom_search_bar">搜尋列放樓底</string>
     <string name="bottom_search_bar_summary">搜尋列擺放頁面樓底。</string>
     <string name="hide_new_apps">收起新推出嘅 app 專區</string>
-    <string name="hide_new_apps_description">新一期頁面入面，新推出同埋最近出咗更新嘅 app 都炒埋同一張清單表列。</string>
+    <string name="hide_new_apps_description">全新一期頁面入面，新推出同埋最近出咗更新嘅 app 都炒埋同一張清單表列。</string>
     <string name="prefs_search_apps">搜尋結果查詢應用程式數目上限。</string>
     <string name="prefs_search_apps_description">搜尋結果包含嘅應用程式數目上限 (設定為 0 則統統包括所有 app)。</string>
     <string name="duplicate_repo_address_FORMAT">個位址 %1$s 已見於現成嘅存庫。</string>
