@@ -477,8 +477,8 @@
     <string name="dlstats_none">Kein Anbieter</string>
     <string name="dlstats_izzyondroid">IzzyOnDroid</string>
     <plurals name="updated_apps">
-        <item quantity="one">%d aktualisierte App</item>
-        <item quantity="other">%d aktualisierte Apps</item>
+        <item quantity="one">%d aktualisierbare App</item>
+        <item quantity="other">%d aktualisierbare Apps</item>
     </plurals>
     <string name="integrity_check_failed">Integritätsprüfung mit nicht übereinstimmendem Hashwert fehlgeschlagen.</string>
     <string name="integrity_check_hashing">Das Abrufen des Hashwerts der heruntergeladenen Datei ist fehlgeschlagen.</string>
